@@ -1,13 +1,13 @@
 
 
 ## 2026-12-04
-Top themes: [('Payments and transfers', 4), ('Execution and reliability', 3), ('Interface and other', 1)]
+Top themes: [('Payments and transfers', 4), ('Execution and reliability', 3), ('Pricing and charges', 3)]
 Fee issue: None
 Weekly Product Pulse — 2026-12-04
 
-Sample: 8 public review records; not representative.
+Sample: 11 public review records; not representative.
 
-Top themes: Payments and transfers (4), Execution and reliability (3), Interface and other (1).
+Top themes: Payments and transfers (4), Execution and reliability (3), Pricing and charges (3).
 
 User quotes:
 - Support agents seem to have no training
