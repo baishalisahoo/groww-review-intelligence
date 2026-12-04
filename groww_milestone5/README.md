@@ -1,0 +1,5 @@
+# Groww Review Intelligence — Milestone 5
+Independent educational prototype. Run `pip install -r requirements.txt` then `streamlit run app.py`.
+Upload CSV with date, review, quote, source columns. The included eight records are paraphrased public reviews with three short verbatim excerpts, collected 4 December 2026. The sampling window is 12 weeks, not a representative sample. Rule-based classification (one primary theme per review), frequency ranking and template summarization are the baseline, not an LLM or semantic RAG implementation. Official pricing context is a static lookup. A recurring fee requires at least two explicit mentions; the sample does not establish one. More fee-specific reviews are required before submission. Automatic square-off alone is not evidence of a fee. The approval checkbox and execute button simulate MCP actions using session state; no real Google Docs/Gmail integration or persistence across sessions. No auto-send. Download the appended notes and EML after approval. No investment advice.
+## Sources
+See sources.md and reviews.csv. Pricing checked 2026-12-04.
