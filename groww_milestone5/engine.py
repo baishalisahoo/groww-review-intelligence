@@ -2,7 +2,12 @@ from collections import Counter
 import re
 from datetime import date
 THEMES={'Payments and transfers':r'withdraw|deposit|transfer|refund|payment|balance','Execution and reliability':r'execution|sell|sold|square.off|refresh|lag','Customer support':r'support|ticket|response','Pricing and charges':r'fee|charge|brokerage|exit load','Interface and other':r'.*'}
-FEES={'Auto square-off charge':r'square.off.{0,35}(?:fee|charge)|(?:fee|charge).{0,35}square.off','Brokerage':r'brokerage|trading fee','DP charge':r'\bdp charge|depository charge','Exit load':r'exit load'}
+FEES = {
+    'Auto square-off charge': r'square.off.{0,35}(?:fee|charge)|(?:fee|charge).{0,35}square.off',
+    'Brokerage': r'brokerage|trading fees?',
+    'DP charge': r'\bdp charges?|depository charges?',
+    'Exit load': r'exit loads?'
+}
 SOURCES=['https://groww.in/pricing','https://groww.in/help/stocks%2C-f%26o-%26ipo/searchable/how-much-is-the-brokerage']
 FACTS={'Brokerage':['Standard equity brokerage is the lower of ₹20 or 0.1% per executed order.','For small trades the minimum is the lower of ₹5 or 2.5% of trade value.','F&O brokerage is ₹20 per order.','Taxes and other charges may apply.','UPI mandate balance pricing differs; consult the pricing page.']}
 def analyse(df):
